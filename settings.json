@@ -1,0 +1,4 @@
+{
+    "terminal.integrated.shellIntegration.quickFixEnabled": false,
+    "terminal.integrated.shellIntegration.enabled": true
+}
